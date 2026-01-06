@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#f5f5f5];
+    color: #2D2D2D;
+  }
+
+  * {
+    @apply box-border;
+  }
+}
+
+@layer components {
+  /* Styles personnalisés si nécessaire */
+}
